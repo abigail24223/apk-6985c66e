@@ -1,0 +1,20 @@
+{
+    "app_name": "\u6253\u55b7\u568f\u7684\u55b7\u706b\u9f99",
+    "package_name": "com.p.app",
+    "version": "1.6",
+    "version_code": 16,
+    "website_url": "https:\/\/www.njazc.cn\/A%20sneezing%20dragon\/",
+    "orientation": "both",
+    "fullscreen": true,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "Discover the fascinating world of a sneezing dragon at https:\/\/www.njazc.cn\/A%20sneezing%20dragon\/, and explore the unique features of \u6253\u55b7\u568f\u7684\u55b7\u706b\u9f99. This app offers an engaging experience, bringing the mythical creature to life with its intriguing concept and interactive design.",
+    "build_id": "6985c66ebc2a4_1770374766",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_6985c66ebc2a4_1770374766.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_6985c66ebc2a4_1770374766.png",
+    "created_at": "2026-02-06 10:46:07"
+}
